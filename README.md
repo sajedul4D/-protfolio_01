@@ -35,13 +35,9 @@ Tools & Platforms: Git, GitHub, VS Code, Figma, etc.
 
 Here are some of my notable projects:
 
-[Project Name] - Short description + Link
+Protfolio - https://protfolio-01-green.vercel.app/
 
-[Project Name] - Short description + Link
 
-[Project Name] - Short description + Link
-
-(Add screenshots or demo links if available)
 
 🌐 Connect with Me
 
