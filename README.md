@@ -1,16 +1,53 @@
-# React + Vite
+Welcome 
+Hi! I'm [Your Name], a passionate [Your Profession, e.g., Web Developer, Designer, or Data Scientist]. This portfolio showcases my projects, skills, and experiences.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+💻 About Me
 
-Currently, two official plugins are available:
+Location: [Your City, Country]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Profession: [Your Profession]
 
-## React Compiler
+Interests: [Coding, Design, AI, etc.]
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Goals: [Short description about your professional goals]
 
-## Expanding the ESLint configuration
+🛠 Skills
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Here are some technologies and tools I work with:
+
+Frontend: HTML, CSS, JavaScript, React, etc.
+
+Backend: Node.js, Express, Django, etc.
+
+Databases: MongoDB, MySQL, PostgreSQL
+
+Tools & Platforms: Git, GitHub, VS Code, Figma, etc.
+
+📂 Projects
+
+Here are some of my notable projects:
+
+[Project Name] - Short description + Link
+
+[Project Name] - Short description + Link
+
+[Project Name] - Short description + Link
+
+(Add screenshots or demo links if available)
+
+🌐 Connect with Me
+
+LinkedIn: [Your LinkedIn URL]
+
+GitHub: [Your GitHub URL]
+
+Email: [Your Email Address]
+
+Portfolio Website: [Your Website URL]
+
+📖 Learn More
+
+You can check my full CV and other details on my Portfolio Website
+.
+
+
