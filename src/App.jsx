@@ -121,27 +121,18 @@ function App() {
   return (
 
     
-    <div>
+    
      
 
       <>
-    
- 
-
-  <div className="">
-    
-     <div id="banner_section" className='container mx-auto  '>
-   
-  
-    <WavyBackground style={styles.container}  >
-     
-<header className="p-4 mt-5  rounded-2xl border-t-4 border-purple-700 sticky top-0 z-50 backdrop-blur-md bg-opacity-80">
+    <div>
+ <header className="p-4 mt-5  py-2 rounded-2xl border-t-4 bg-purple-900 border-blue-900 sticky fixed top-0 z-50 backdrop-blur-md bg-opacity-80 text-black">
       <div className="container flex justify-between h-10 mx-auto md:justify-center md:space-x-8">
 
         {/* LEFT MENU */}
         <ul className="items-stretch hidden space-x-3 md:flex">
           <li title="Home">
-            <a href="#banner_section" className={linkStyle("banner_section", "text-violet-500")}>
+            <a href="#banner_section" className={linkStyle("banner_section", "text-black-500")}>
               <FaHome />
               <span className={`absolute left-0 -bottom-1 h-0.5 bg-violet-500 transition-all
                 ${active === "banner_section" ? "w-full" : "w-0 group-hover:w-full"}`} />
@@ -167,7 +158,7 @@ function App() {
 
         {/* LOGO */}
         <a href="#banner_section" className="flex items-center p-2">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 32 32" className="w-20 h-20 dark:text-violet-600">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 32 32" className="w-20 h-20 dark:text-black-600">
   <path d="M22.5 9c-1.2-1.5-3.5-1.8-5.1-1.8-1.7 0-3.5 0.5-4.5 1.5-1 1-1 2.5 0 3.5 1 1 2.5 1 3.5 1 1 0 2.5 0 3.2 1 0.7 1 0 2-1 2.5-1 0.5-2.5 0.5-3.5 0.5-1.2 0-2.5-0.5-3-1.5l1.5-1c0.3 0.5 1 1 2 1 1 0 2.5 0 3-1 0.5-1 0-2-1-2.5-1-0.5-2.5-0.5-3.5-0.5-2 0-3.5 1-3.5 3s1.5 3 3.5 3c2 0 3.5-1 4-2l-1.5-1c-0.5 0.5-1.5 1-3 1-1.5 0-2.5-1-2.5-2s1-2 2.5-2c1 0 2 0.5 2.5 1l1.5-1z"></path>
 </svg>
 
@@ -201,9 +192,18 @@ function App() {
         </ul>
       </div>
     </header>
+
+  <div className="">
+    
+     <div id="banner_section" className='container mx-auto  '>
+   
+  
+    <div className="bg-[rgb(13,10,30)]" style={styles.container}  >
+     
+
   
       <div  className="max-w-4xl mx-auto pb-40 mt-40">
-        <TimeZone></TimeZone>
+        {/* <TimeZone></TimeZone> */}
         
       <p style={{ ...styles.text, color: color }} className="text-2xl md:text-4xl lg:text-7xl text-white font-bold inter-var text-center">
         HI, I'M  SAJEDUL 
@@ -216,73 +216,11 @@ function App() {
         <button className="btn bg-white text-black border-none"> View My Work</button>
       </div>
       </div>
-    </WavyBackground>
+    </div>
      </div>
      
 
- <header className="p-4 mt-30 rounded-2xl border-t-4 border-purple-600 sticky top-0 z-50 backdrop-blur-md bg-opacity-80">
-      <div className="container  flex justify-between h-10 mx-auto md:justify-center md:space-x-8">
 
-        {/* LEFT MENU */}
-        <ul className="items-stretch hidden space-x-3 md:flex">
-          <li title="Home">
-            <a href="#banner_section" className={linkStyle("banner_section", "text-violet-500")}>
-              <FaHome />
-              <span className={`absolute left-0 -bottom-1 h-0.5 bg-violet-500 transition-all
-                ${active === "banner_section" ? "w-full" : "w-0 group-hover:w-full"}`} />
-            </a>
-          </li>
-
-          <li title="About">
-            <a href="#about_section" className={linkStyle("about", "text-violet-500")}>
-              <RiContactsLine />
-              <span className={`absolute left-0 -bottom-1 h-0.5 bg-violet-500 transition-all
-                ${active === "about" ? "w-full" : "w-0 group-hover:w-full"}`} />
-            </a>
-          </li>
-
-          <li title="Skills">
-            <a href="#skill_section" className={linkStyle("skills", "text-violet-500")}>
-              <GiSkills />
-              <span className={`absolute left-0 -bottom-1 h-0.5 bg-violet-500 transition-all
-                ${active === "skills" ? "w-full" : "w-0 group-hover:w-full"}`} />
-            </a>
-          </li>
-        </ul>
-
-        {/* LOGO */}
-        <a  className="flex items-center p-2">
-         <img className="w-15 h-15 rounded-full" src="https://i.ibb.co.com/p6F8Cn8x/10c2a71f-bf57-4899-aa98-cef0b4200c2f-removebg-preview.png" alt="" />
-        </a>
-
-        {/* RIGHT MENU */}
-        <ul className="items-stretch hidden space-x-3 md:flex">
-          <li title="Project">
-            <a href="#project-section" className={linkStyle("projects", "text-green-400")}>
-              <AiFillProject />
-              <span className={`absolute left-0 -bottom-1 h-0.5 bg-green-400 transition-all
-                ${active === "projects" ? "w-full" : "w-0 group-hover:w-full"}`} />
-            </a>
-          </li>
-
-          <li title="Contact">
-            <a href="#contact_section" className={linkStyle("contact", "text-green-400")}>
-              <MdOutlineContactPhone />
-              <span className={`absolute left-0 -bottom-1 h-0.5 bg-green-400 transition-all
-                ${active === "contact" ? "w-full" : "w-0 group-hover:w-full"}`} />
-            </a>
-          </li>
-
-          <li title="Testimonials">
-            <a href="#client" className={linkStyle("testimonials", "text-green-400")}>
-              <MdPreview />
-              <span className={`absolute left-0 -bottom-1 h-0.5 bg-green-400 transition-all
-                ${active === "testimonials" ? "w-full" : "w-0 group-hover:w-full"}`} />
-            </a>
-          </li>
-        </ul>
-      </div>
-    </header>
      <div id="about_section" className="py-20   ">
       <div className="container px-4 mx-auto mb-5 ">
         <div><h2 className="text-center text-3xl font-bold">ABOUT <span className="text-purple-700">ME</span></h2></div>
@@ -1174,9 +1112,9 @@ Outside of coding, I find joy in listening to music, especially instrumental and
 </footer>
 </div>
     
-
+</div>
     </>
-    </div>
+    
   )
 }
 
